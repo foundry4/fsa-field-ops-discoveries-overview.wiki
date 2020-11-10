@@ -1,54 +1,64 @@
+**Project**
+
+- [Home](home)
+- [Methodology](methodology)
+- [Principles](principles)
+- [Team](team)
+- [Timeline & ceremonies](timeline-and-ceremonies)
+- [Show & tells](show-and-tells)
+- [Retrospectives](retrospectives)
+- [Weeknotes](https://github.com/foundry4/fsa-weeknotes/wiki#)
+
 **Discovery**
-- [Executive summary](Home)
-- [Methodology](Methodology)
-- [Timeline & ceremonies](Timeline-&-ceremonies)
-- [Problem statement, hypothesis & goals](Problem-statement,-hypothesis-&-goals)
-- [Team](Team)
-- [Principles](Principles)
-- [Working open](Working-open)
-- [Week notes](Week-notes)
-- [Show & tells](Show-&-tells)
-- [Retrospectives](Retrospectives)
-- [Recommendations](Recommendations)
-- [Moving to Alpha](Moving-to-alpha)
 
-**Service**
-- [Service overview](Service-overview)
-- [Service context](Service-context)
-- [Governance overview](Governance-overview)
-- [Mission, vision & goals](Mission,-vision-&-goals)
-- [Service experience blueprint](Service-experience-blueprint)
-- [Service pain & opportunities](Service-pain-&-opportunities)
-
-**Policy & legislation**
-- [Legislation overview](Legislation-overview)
-- [Policy overview](Policy-overview)
+- [Scope](scope-and-drivers)
+- [Findings](themes)
+- Recommendations 
+  - [Principles](recommendations)
+  - [Service Proposal](service-proposal)
+  - [Backlog](implementation-backlog)
+- [Service Assessment](service-assessment)
+- [Outputs](outputs)
 
 **Users**
-- [User personas & segments](User-personas-&-segments)
-- [User needs](User-needs)
-- [User journey map](User-journey-map)
-- [User pain & opportunities](User-pain-&-opportunities)
 
-**Operations**
-- [Volumes & metrics](Volumes-&-metrics)
-- [Service process](Service-process)
-- [Service capabilities](Service-capabilities)
-- [Operations pain & opportunities](Operations-pain-&-opportunities)
+* [Research findings](research-findings)
+* [Pain points and opportunities](pain-points-and-opportunities)
+* [User segments](User-segments)
+* [Personas](personas)
+* [User needs](user-needs)
+* [User story mapping](user-story-mapping)
+
+**Prototyping**
+
+- [Design Considerations](Design-considerations)
+- [Application form](Prototype-application-form)
+- [Case management system](Prototype-case-management-system)
+- [Analysis v User Needs](prototype-analysis)
 
 **Technology**
-- [Technology overview](Technology-overview)
-- [Technology assets](Technology-assets)
-- [Common components](Common-components)
-- [Technology pain & opportunities](Technology-pain-&-opportunities)
 
-**Data**
-- [Data assets](Data-assets)
-- [Data flow](Data-flow)
-- [Privacy Impact Assessment](Privacy-impact-assessment)
-- [Data pain & opportunities](Data-pain-&-opportunities)
+* [Technology Overview](technology-overview)
+* [Potential Approaches](High-Level-Technology-Approaches)
+* [Data and API](Data-and-API)
+* [API Use and Considerations](Uses-of-the-API)
+* [Workflow and Status](Technology---Workflow-&-Statuses)
+* [Technology Recommendations](Future-Technology-Recommendations)
 
-**How to guides**
-- [Markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
-- [How to clone this wiki](How-to-clone-this-wiki)
-- [How to insert a picture or file](How-to-insert-a-picture-or-file)
+**Services Comparison**
+
+* [Macro Framework](macro-comparison) 
+* [User Journeys](user-journeys-comparison)
+* [Tooling](Tooling-comparison)
+  * [Dairy](dhi-process-and-task-flow)
+  * [Meat](uai-process-and-task-flow)
+  * [Wine](wine-process-and-task-flow)
+* [Information Requirements](Information-flow)
+* [Audit](audit-summary)
+
+**Reference**
+
+- [Background Documents](references)
+- [User Research](user-research)
+- [Glossary](glossary)
+

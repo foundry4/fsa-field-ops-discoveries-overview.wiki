@@ -1,49 +1,14 @@
-# Service Title
+This wiki documents research and [recommendations](recommendations) for the [**{name of}** service](definition). 
 
-<img src="https://github.com/notbinary/discovery-template/blob/master/Assets/DiscoveryLogo.png" width=120px/>
+Findings are based on a [discovery](methodology) project carried out by [Notbinary](team) during [{timeframe}](timeline-and-ceremonies). 
 
-## Welcome!
+The discovery [goal](scope) is to more fully understand
 
-This wiki contains documentation describing the [ ... ] Service. It is intended to be a place where the squad (team) can keep track of progress and document their findings from the discovery, and extend into the full lifecycle of the service if it progresses to Alpha (and beyond). It is also intended to be a 'homepage' where the squad can signpost to data and information that exists elsewhere.
+- 
 
-## Service
+This will support ... 
 
-[Insert a brief overview of the service]
+***
 
-[Read more...](Service-overview)
+This documentation is supplemented by weekly [show and tell](show-and-tells) videos, summary [project notes](https://github.com/notbinary/fsa-weeknotes/wiki#) and [full project documentation](link to Google drive working folder).
 
-## Policy & legislation
-
-[Insert a brief overview of the policy & legislation that governs the service]
-
-[Read more...](Legislation-overview)
-
-## Users
-
-[Insert a brief overview of the users of the service]
-
-[Read more...](User-personas-&-segments)
-
-## Operations
-
-[Insert a brief overview of how the service operates]
-
-[Read more...](Volumes-&-metrics)
-
-## Technology
-
-[Insert a brief overview of the technology that the service uses]
-
-[Read more...](Technology-overview)
-
-## Data
-
-[Insert a brief overview of the data that the service manages and uses]
-
-[Read more...](Data-assets)
-
-## Recommendations
-
-[Insert a brief overview of the recommended next steps as a result of the discovery]
-
-[Read more...](Recommendations)
