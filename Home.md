@@ -2,7 +2,7 @@ This wiki documents research and [recommendations](recommendations) for the [**F
 
 Findings are based on a review conducted by [Foundry4](team) during [Oct-Nov 2020](timeline-and-ceremonies). 
 
-The [goal](scope) is to consolidate understanding from previous [discoveries](Discovery-Index) carried out between August 2019 and August 2020 into
+The [goal](scope-and-drivers) is to consolidate understanding from previous [discoveries](Discovery-Index) carried out between August 2019 and August 2020 into
 
 * Timesheeting
 * Resourcing
