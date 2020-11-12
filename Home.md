@@ -1,8 +1,8 @@
 This wiki documents research and [recommendations](recommendations) for the [**Field Ops Inspections** services](definition). 
 
-Findings are based on [discovery](methodology) projects carried out between August 2019 and August 2020 by Notbinary and followup research conducted by [Foundry4](team) between [27 Oct 2020 and 20 Nov 2020](timeline-and-ceremonies). 
+Findings are based on a review conducted by [Foundry4](team) during [Oct-Nov 2020](timeline-and-ceremonies). 
 
-The project [goal](scope) is to consolidate understanding from previous discoveries into
+The [goal](scope) is to consolidate understanding from previous [discoveries](Discovery-Index) carried out between August 2019 and August 2020 into
 
 * Timesheeting
 * Resourcing
