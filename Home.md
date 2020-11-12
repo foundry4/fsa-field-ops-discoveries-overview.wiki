@@ -16,5 +16,5 @@ This will support alignment of the Field Ops Continuous Improvement programme wi
 
 ***
 
-This documentation is supplemented by weekly [show and tell](show-and-tells) videos and [full project documentation](link to Google drive working folder).
+This documentation is supplemented by weekly [show and tell](show-and-tells) videos and [full project documentation](https://drive.google.com/drive/u/0/folders/1sKZB7zvl6t6Y_uMWf0Lr4o2B70JgmSAe).
 
