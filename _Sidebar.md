@@ -8,8 +8,6 @@
 - [Show & tells](show-and-tells)
 - [Retrospective](Discovery-Retrospective)
 
-
-
 **Discovery**
 
 - [Scope](scope-and-drivers)
@@ -18,11 +16,8 @@
   - [Principles](recommendations)
   - [Service Proposal](service-proposal)
   - [Backlog](implementation-backlog)
-  
 - [Risks](risks)
-
-  
-
+ 
 **Outputs**
 
 * [Outputs](outputs)
@@ -31,8 +26,6 @@
 * [Macro Framework](macro-comparison)  
 * [Technology Overlay](technology-overlay)
 * [Information Requirements](Information-flow)
-
-
 
 **Research**
 
@@ -43,10 +36,7 @@
 * [FCI & CCIR](https://github.com/FoodStandardsAgency/notbinary-fci-ccir/wiki)
 * [Approvals](https://github.com/FoodStandardsAgency/notbinary-approvals/wiki)
 
-
-
 **Reference**
 
 - [Background Documents](references)
 - [Glossary](glossary)
-
