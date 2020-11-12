@@ -10,7 +10,7 @@
 
 - [Definition](service-definition) (including vision, goals and objectives)
 
-- [Experience map](service-blueprint) (including business process map and key system touchpoints)
+- [Service overview](service-blueprint) 
 
 - [Metrics](volume-metrics)
 

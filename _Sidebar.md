@@ -6,8 +6,9 @@
 - [Team](team)
 - [Timeline & ceremonies](timeline-and-ceremonies)
 - [Show & tells](show-and-tells)
-- [Retrospectives](retrospectives)
-- [Weeknotes](https://github.com/foundry4/fsa-weeknotes/wiki#)
+- [Retrospective](Discovery-Retrospective)
+
+
 
 **Discovery**
 
@@ -17,48 +18,35 @@
   - [Principles](recommendations)
   - [Service Proposal](service-proposal)
   - [Backlog](implementation-backlog)
-- [Service Assessment](service-assessment)
-- [Outputs](outputs)
+  
+- [Risks](risks)
 
-**Users**
+  
 
-* [Research findings](research-findings)
-* [Pain points and opportunities](pain-points-and-opportunities)
-* [User segments](User-segments)
-* [Personas](personas)
-* [User needs](user-needs)
-* [User story mapping](user-story-mapping)
+**Outputs**
 
-**Prototyping**
-
-- [Design Considerations](Design-considerations)
-- [Application form](Prototype-application-form)
-- [Case management system](Prototype-case-management-system)
-- [Analysis v User Needs](prototype-analysis)
-
-**Technology**
-
-* [Technology Overview](technology-overview)
-* [Potential Approaches](High-Level-Technology-Approaches)
-* [Data and API](Data-and-API)
-* [API Use and Considerations](Uses-of-the-API)
-* [Workflow and Status](Technology---Workflow-&-Statuses)
-* [Technology Recommendations](Future-Technology-Recommendations)
-
-**Services Comparison**
-
-* [Macro Framework](macro-comparison) 
-* [User Journeys](user-journeys-comparison)
-* [Tooling](Tooling-comparison)
-  * [Dairy](dhi-process-and-task-flow)
-  * [Meat](uai-process-and-task-flow)
-  * [Wine](wine-process-and-task-flow)
+* [Outputs](outputs)
+* [Business Model](business-model)
+* [Service Overview](user-journeys-comparison)
+* [Macro Framework](macro-comparison)  
+* [Technology Overlay](technology-overlay)
 * [Information Requirements](Information-flow)
-* [Audit](audit-summary)
+
+
+
+**Research**
+
+* [Discovery Index](Discovery-Index)
+* [Timesheeting](https://github.com/FoodStandardsAgency/notbinary-timesheeting/wiki)
+* [Resourcing](https://github.com/FoodStandardsAgency/notbinary-inspections/wiki)
+* [Field Ops Inspections](https://github.com/FoodStandardsAgency/notbinary-fieldops-inspections/wiki)
+* [FCI & CCIR](https://github.com/FoodStandardsAgency/notbinary-fci-ccir/wiki)
+* [Approvals](https://github.com/FoodStandardsAgency/notbinary-approvals/wiki)
+
+
 
 **Reference**
 
 - [Background Documents](references)
-- [User Research](user-research)
 - [Glossary](glossary)
 
