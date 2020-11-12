@@ -2,21 +2,12 @@
 
 Stage | Duration | Start | End | Sprint Cycles
 ---|---|---|---|---
-Discovery | 7 weeks | 4 Nov 2019 | 20 Dec 2019 | Weekly
+Discovery Review | 3 weeks | 27 Oct 2020 | 20 Nov 2020 | Weekly
 
 ## Ceremonies
 
 Ceremony | Day | Time 
 ---|---|---
-Daily stand-up | Weekdays | 9:15am- 9:30am 
+Daily stand-up | Weekdays | 12pm-12:15pm 
 Show & Tell | Friday | 11am-12pm 
-Sprint Planning | Friday | 9:30am - 10:00am 
-Retrospective | Friday | 1pm-1:45pm 
 
-## Schedule Routine
-
-Monday: working remotely
-
-Tuesday - Thursday: Foss House / Mallard House
-
-Friday: working remotely
