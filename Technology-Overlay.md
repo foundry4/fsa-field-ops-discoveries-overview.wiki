@@ -1,16 +1,13 @@
 
-| Stage | Inspection Cycle | Dairy | Meat | Wine |
-| --  | --  | --  | -- | -- |
-| Engagement |  | | |  |
-| Onboarding |  | | | |
-| Plan | Plan<br />Schedule<br />Followup | | | |
-| Change | Plan<br />Schedule | | | |
-| Inspect | Prepare<br />Inspect<br />Report<br />Followup | | | |
-| Audit | *Full Cycle* | | | |
-| Sampling / Testing | Inspect | | | |
-| Enforcement | Followup | | | |
-| Offboarding |  | | | |
-| Assurance |  | | | |
+| Inspection Cycle | Dairy | Meat | Wine | Audit |
+| --  | --  | -- | --  | --  |
+| **Plan**<br />*Forward planning of upcoming inspection targets (typically quarterly and annual)*<br /><br />PLAN / CHANGE | K2 Scheduler (Dairy)<br /> | K2 Scheduler (UAI)<br/>OGD/Public Complaint Report (alt-proc trigger)<br/>(Partial / Full) Audit Scheduler / Calendar<br/>Google Maps<br/>SSRS<br/> | Wine Database (Schedule)<br/>Visit Planner | K2 Audit Scheduler<br/>Allocations Spreadsheet<br/>Outlook |
+| **Schedule**<br />*Inspector diarises and liaises with FBO as necessary*<br /><br />PLAN / CHANGE | K2 Scheduler (Dairy)<br/>PowerBI Map<br/>Conversation FT > PT | K2 Scheduler (UAI)<br/>Outlook | Wine Database (Schedule) <br/>Visit Planner <br/>Outlook<br/>Companies House | K2 Audit Scheduler (set date and send letter to FBO) |
+| **Prepare:** <br/>*Gather and review inputs based on previous visits, known activities and other intelligence<br/>Define inspection scope*<br /><br />INSPECT | Producer Report<br/>(Sharepoint) | FSA Sharepoint<br/>Wisdom / Plant Profile (UAI)<br/>Enforcement Letters / Notices<br/>Chronos<br/>CAR Report | Wine Database (Citrix) (previous reports, h&s alerts)<br/>N drive<br/>Personal Notebook | Chronos<br/>MOC / MOC template<br/>Previous Visits (such as recent UAI, while report is not updated) - liaise with UAI<br/>Field Ops Sharepoint for UAI / referrals / notices / photographs<br/>Use UAI Plant Profile (or Google) |
+| **Inspect:** <br />*Carry out and record inspection activities against inspection scope* <br /><br />INSPECT / AUDIT / SAMPLING & TESTING | Sat Nav (to travel to site)<br/>Contemporaneous notebooks<br/>Aide-memoire<br/>DH10 (‘fault’ code reference)<br/>Digipen -> Tablet <br/>Mobile phone | Personal notes<br/>Draft Remedial Action Notice<br/>Camera / Mobile phone, Probe | Trader / Vineyard Questionnaire and Discussion Sheet<br/>Personal Notebook<br/>Phone (Camera: Timestamp) <br/>Latest Visit Report <br/>Wine Inspector Kit | Samsung J5 (photographs)<br/>MOC template (including closing meeting form)<br/>Notes and evidence |
+| **Report:** *Write up, circulate and store inspection report, including notices, non-compliances, and any actions taken or required* <br /><br />INSPECT | DH10 (letter snippets)<br/>Inspection Report<br/>Enforcement Forms<br/>Producer Report<br/>(Sharepoint) | K2 (UAI) for Inspection Report<br/>Chronos / CAR Report<br/>Plant Profile (UAI)<br/>(OneDrive)<br/>Enforcement Letters / Notices | Email (Infringements to CSU / Legal; Email Guidance Notes to FBO)<br/>Wine Database (Citrix) <br/> | K2 Audit Scheduler<br/>Monthly KPI Report |
+| **Followup:** <br />*Schedule and conduct follow up visits.  Verify actions required have been taken.  Close or escalate as needed.*<br /><br />ENFORCEMENT | (Inspector Calendars)<br/>Enforcement Forms | (Partial) Audit Scheduler / Calendar<br/>UAI Tracker Spreadsheet | Not Applicable(incoming queries passed on to WSI) | UAI Plant Profile |
+| **Operate:**<br />*Carry out service delivery admin and operational reporting*<br /><br />ENGAGEMENT / ONBOARDING / OFFBOARDING / ASSURANCE | Invoice Wizard (spreadsheet template -> Oracle) | Timesheeting | Local Visit Progress | PowerBI<br />Monthly KPI Report |
 
 ### Inspection Cycles
 
