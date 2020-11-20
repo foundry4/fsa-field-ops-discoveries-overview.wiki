@@ -14,9 +14,8 @@
 - [Continuous Improvement](continuous-improvement)
 - [Commentary](commentary)
 - Recommendations 
-  - [Principles](recommendations)
   - [Pathways](pathways)
-  - [Backlog](implementation-backlog)
+  - [Backlog](backlog)
 - [Risks](risks)
  
 **Outputs**
