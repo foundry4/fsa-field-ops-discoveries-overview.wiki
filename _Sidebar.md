@@ -17,11 +17,11 @@
   - [Pathways](pathways)
   - [Backlog](backlog)
 - [Risks](risks)
- 
+
 **Outputs**
 
 * [Outputs](outputs)
-* [Business Model](business-model)
+* [Business Model](business-model-canvas)
 * [Alignment Scorecard](alignment-scorecard)
 * [Macro Framework](macro-comparison)  
 * [Service Overview](service-overview)
