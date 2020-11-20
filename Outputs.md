@@ -1,37 +1,12 @@
 **Delivery**
 
-- [Key themes](themes)
-
-- [Prioritised recommendations](recommendations)
-
-- [Discovery pack]()
+- [Consolidated Learnings](Discovery-Index)
+- [Recommendations](recommendations)
+- [Prioritised Next Steps](backlog)
 
 **Service**
 
-- [Definition](service-definition) (including vision, goals and objectives)
+- [End-to-end service overview](service-overview) 
+- [Alignment Scorecard](alignment-scorecard) 
+- [Legacy apps overlay](Technology-Overlay)
 
-- [Service overview](service-blueprint) 
-
-- [Metrics](volume-metrics)
-
-- [Alignment](service-context) within business context
-
-- [Constraints](service-constraints) (including [policy and legislation](service-definition#))
-
-**Users**
-
-- [Segments](User-needs#segments) - see also [Stakeholders](users-stakeholders) 
-- [Personas](User-needs#personas) 
-- [User stories](User-stories)
-
-- [Journey map](User-journey)
-
-- [Pain points and opportunities](Pain-points-and-opportunities) landscape 
-
-**Technology & Data**
-
-- [Current architecture](Technology-architecture)
-
-- [High-level data flows](Data-flows) (internal and external ecosystems)
-
-- Potential [common components](common-components)
