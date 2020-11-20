@@ -15,8 +15,17 @@ A recurring theme in this consolidation exercise is to identify the common basel
 
 These are processes completed across all food domains, although the ways of working and the tools used differ.
 
-### Using the service lifecycle
+**INSERT IMAGE (TO BE ADDED BY 25/11/2020)**
 
+### Using the service lifecycle
+The service lifecycle is a way to re-imagine Field Ops and the wider FSA in terms of:
+* Interactions between the FSA and FBO.
+* Interactions between different teams within the FSA.
+* The data flow and how the FSA's record of the FBO is created and managed over time.
+* Considering the data entry and use points and how the user will complete that action.
+* Seeing how the interactions and data could flow as a single journey.
+
+This means we can also visualise how the interactions and data flow are interrupted by isolated processes, multiple data stores, manual handovers and transfer of information
 
 
 ### Next steps
