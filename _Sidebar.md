@@ -11,9 +11,9 @@
 **Discovery**
 
 - [Scope](scope-and-drivers)
-- [Continuous Improvement](continuous-improvement)
 - [Commentary](commentary)
 - Recommendations 
+  - [Continuous Improvement](continuous-improvement)
   - [Pathways](pathways)
   - [Backlog](backlog)
 - [Risks](risks)
