@@ -1,11 +1,19 @@
 ## Re-aligning the service lifecycle
 The five discoveries completed between August 2019 and August 2020 purposefully focused on component parts of the bigger, end-to-end delivery of the official controls across Dairy, Meat and Wine.
 
-We now need to bring those component parts together in a way that puts the focus on the lifecycle of interactions between the FSA and an FBO, and avoids putting boundaries around the teams that carry out specific processes and tasks. 
+We now need to bring those component parts together in a way that **puts the focus on the lifecycle of interactions between the FSA and an FBO**, and **avoids putting boundaries around the teams** that carry out specific processes and tasks. 
 
+A recurring theme in this consolidation exercise is to identify the common baseline and then apply the variables. The same principle has been applied in creating the service lifecycle which has been simplified to eight core processes:
+* **Engagement** - stakeholder management activities.
+* **Onboarding** - setting up a new FBO and adding them to the programme of official controls.
+* **Plan operations** - long term inspection regimes and resource management; short-term scheduling.
+* **Change operations** - updating inspection regimes, resource management and scheduling in a timely manner.
+* **Verification** - Audit, Inspection, and Sampling & Testing activities.
+* **Enforcement** - managing incidents and non-compliance with the official controls.
+* **Offboarding** - stopping the deliver of official controls.
+* **Assurance** - leveraging information to enable reporting, data sharing, business planning, business intelligence, and continuous improvement.
 
-
-
+These are processes completed across all food domains, although the ways of working and the tools used differ.
 
 ### Using the service lifecycle
 
