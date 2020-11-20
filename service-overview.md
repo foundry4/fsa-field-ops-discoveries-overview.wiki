@@ -30,8 +30,8 @@ The simplified service lifecycle comprises eight core processes:
 The service overview shows:
 * The stage in the **service lifecyle**.
 * The relevant **service 'practice'** - e.g. stakeholder management, change management.
-* **Process** - the high-level process that groups a number of tasks.
-* **Job to be done** - the tasks that need to be completed to deliver part or all of the service.
+* **Process** - the high-level processes that make up part or all of the service.
+* **Job to be done** - the tasks that need to be completed to deliver part or all of the process.
 * **Success criteria** - the main objective for carrying out the task.
 * **Value** - How completing the task adds value to the FSA and/or the FBO.
 * **Baseline requirements** - The essential user needs to complete the task.
