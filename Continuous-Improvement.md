@@ -1,0 +1,1 @@
+Continuous improvement is about bringing together behaviour change and technology improvements to reduce the friction of getting things done and make service delivery more consistent, so everyone can benefit from localised innovation.
