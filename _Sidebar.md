@@ -27,7 +27,6 @@
 * [Service Overview](service-overview)
 * [Service Lifecycle](service-lifecycle)
 * [Technology Overlay](technology-overlay)
-* [Information Requirements](Information-flow)
 
 **Research**
 
