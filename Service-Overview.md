@@ -46,3 +46,5 @@ Each of the core process contains a number of workflows - the steps to achieve a
 We have mapped some of these core processes as part of the previous discoveries, particularly for Approvals.
 
 Mapping to this level makes it easier to spot and discuss where a process could be improved and/or where the cause of a problem might lie. The process can then be 're-wired' and improved either through process redesign, revising working practices, using technology, or a combination of these.
+
+The process and workflow maps become an ongoing reference for continuous improvement, and a tool for bringing new team members up to speed.
