@@ -11,10 +11,11 @@
 **Discovery**
 
 - [Scope](scope-and-drivers)
-- [Findings](themes)
+- [Continuous Improvement](continuous-improvement)
+- [Commentary](commentary)
 - Recommendations 
   - [Principles](recommendations)
-  - [Service Proposal](service-proposal)
+  - [Pathways](pathways)
   - [Backlog](implementation-backlog)
 - [Risks](risks)
  
@@ -22,8 +23,10 @@
 
 * [Outputs](outputs)
 * [Business Model](business-model)
-* [Service Overview](user-journeys-comparison)
+* [Alignment Scorecard](alignment-scorecard)
 * [Macro Framework](macro-comparison)  
+* [Service Overview](service-overview)
+* [Service Lifecycle](service-lifecycle)
 * [Technology Overlay](technology-overlay)
 * [Information Requirements](Information-flow)
 
