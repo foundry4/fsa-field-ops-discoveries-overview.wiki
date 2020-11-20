@@ -18,7 +18,7 @@ The second aim is to start rethinking Operations, less in terms of which team do
 
 The simplified service lifecycle comprises eight core processes:
 * **Engagement** - stakeholder management activities.
-* **Onboarding** - setting up a new FBO.
+* **Onboarding** - setting up a new FBO and adding them to the programme of official controls.
 * **Plan operations** - long term inspection regimes and resource management; short-term scheduling.
 * **Change operations** - updating inspection regimes, resource management and scheduling in a timely manner.
 * **Verification** - Audit, Inspection, and Sampling & Testing activities.
