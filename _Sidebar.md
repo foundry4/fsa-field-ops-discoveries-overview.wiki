@@ -41,4 +41,3 @@
 **Reference**
 
 - [Background Documents](references)
-- [Glossary](glossary)
