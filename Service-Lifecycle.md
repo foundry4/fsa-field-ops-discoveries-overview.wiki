@@ -17,6 +17,7 @@ These are processes completed across all food domains, although the ways of work
 The **Service Lifecycle** presents a very simplified view of these processes, stripped back to the basics.
 
 **INSERT IMAGE** 20201120_fsa_field_ops_service_lifecycle_realignment
+[![Service Lifecycle](uploads/20201120_fsa_field_ops_service_lifecycle_realignment.png)](https://drive.google.com/file/d/1-V-bavD1cs_IjPGXerUITW0BgDtGqkh1/view?usp=sharing)
 
 Click to open the service lifecycle in [Google Drive (PDF)](https://drive.google.com/file/d/1-V-bavD1cs_IjPGXerUITW0BgDtGqkh1/view?usp=sharing)
 
