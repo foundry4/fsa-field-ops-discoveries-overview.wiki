@@ -39,10 +39,10 @@ The service overview shows:
 Tick boxes show whether the task is relevant to Dairy, Meat, and/or Wine. This does not mean processes and tools should be developed for single domains; it simply marks out the primary use case but may be extendable to all domains.
 
 The service overview also shows a list of current jobs to be done, extracted from the previous discoveries and aligned to show similar tasks across Dairy, Meat and Wine. 
-Finally, it shows where the current task sits in the Service Value Chain originally defined by Deloitte in 2018 as part of the Ops Transformation Programme.
+Finally, it shows where the current task sits in the Service Value Chain originally defined by Deloitte in 2018 as part of the Ops Transformation Programme. These reflect the current, predominantly team-based responsibilities rather than the process-first approach being advocated in this project.
 
 ### Next steps
-Each of the core process contains a number of workflows - the steps to achieve a specified outcome.
+Each of the eight core processes contains a number of workflows - the steps to achieve a specified outcome.
 We have mapped some of these core processes as part of the previous discoveries, particularly for Approvals.
 Process and workflow mapping should be completed across the service lifecycle.
 
