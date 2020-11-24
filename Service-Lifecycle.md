@@ -14,8 +14,10 @@ A recurring theme in this consolidation exercise is to identify the common basel
 * **Assurance** - leveraging information to enable reporting, data sharing, business planning, business intelligence, and continuous improvement.
 
 These are processes completed across all food domains, although the ways of working and the tools used differ.
+The **Service Lifecycle** presents a very simplified view of these processes, stripped back to the basics.
 
 **INSERT IMAGE (TO BE ADDED BY 25/11/2020)**
+20201120_fsa_field_ops_service_lifecycle_realignment
 
 Click to open the service lifecycle in [Google Drive (PDF)](https://drive.google.com/file/d/1-V-bavD1cs_IjPGXerUITW0BgDtGqkh1/view?usp=sharing)
 
@@ -27,7 +29,12 @@ The service lifecycle is a way to re-imagine Field Ops and the wider FSA in term
 * Considering the data entry and use points and how the user will complete that action.
 * Seeing how the interactions and data could flow as a single journey.
 
-This means we can also visualise how the interactions and data flow are interrupted by isolated processes, multiple data stores, manual handovers and transfer of information
+This means we can also visualise how the interactions and data flow are interrupted by isolated processes, multiple data stores, manual handovers and transfers of information.
 
 
 ### Next steps
+The Service Lifecyle should be used in conjunction with the [Service Overview](https://github.com/foundry4/fsa-field-ops-discoveries-overview/wiki/service-overview) and [Alignment Scorecard](https://github.com/foundry4/fsa-field-ops-discoveries-overview/wiki/alignment-scorecard). As a package, the overview and lifecycle should be used to review, refine and redesign processes from a Field Operations perspective. The scorecard should help ensure any improvement work takes the seven Future Delivery Model into consideration.
+
+The Service Overview shows that each stage of the lifecycle is made up of a number of processes. The next stage should be to map the workflows for completing each process. Mapping a standard set of workflows would give Field Ops a reference point for continuous improvement, a way to design out pain points, and a quick reference tool for onboarding new Field Ops staff.
+
+The Approvals discovery completed in August 2020 gives an example of [workflow mapping](https://github.com/foundry4/fsa-approvals/wiki/service-timeline).
