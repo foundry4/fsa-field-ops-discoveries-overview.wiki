@@ -6,31 +6,16 @@ The primary common denominator for all work at the FSA is the mission statement,
 A second common principle is the ambition to become a "**modern regulator**". This provides a vision that both Ops Transformation and Field Operations through Continuous Improvement are working towards. While Field Ops Continuous Improvement are iterating the current tools and processes, Ops Transformation has defined **seven elements** that make up its **Future Delivery Model**.
 
 These elements are:
-
-+---------------------------------------+---------------------------------------------------------------------------------------------+
-| Element                               | Definition                                                                                  |
-+---------------------------------------+---------------------------------------------------------------------------------------------+
-| Shared accountability                 | Between industry (responsible for doing) & the FSA as regulator (responsible for checking). |
-+---------------------------------------+---------------------------------------------------------------------------------------------+
-| Digitised ‘real-time’ data by default | Collection of data at point of entry.                                                       |
-|                                       | Collect once, use many.                                                                     |
-|                                       | Open data – sharing agreements with third parties.                                          |
-+---------------------------------------+---------------------------------------------------------------------------------------------+
-| Tailored inspection regime            | Outcome-based; linked to the risk & charged accordingly.                                    |
-+---------------------------------------+---------------------------------------------------------------------------------------------+
-| Modernised management                 | Digitised & automated allocation and performance management.                                |
-+---------------------------------------+---------------------------------------------------------------------------------------------+
-| Robust assurance regime               | Linked to intelligence-led evidence.                                                        |
-|                                       | Links to third party assurance                                                              |
-+---------------------------------------+---------------------------------------------------------------------------------------------+
-| In-house capability and capacity      | Recruitment, L&D & career pathways (future resilience).                                     |
-|                                       | Retention with improved enforcement outcomes.                                               |
-+---------------------------------------+---------------------------------------------------------------------------------------------+
-| Transparent compliance                | Scoring for production.                                                                     |
-|                                       | Links to third party retailers.                                                             |
-+---------------------------------------+---------------------------------------------------------------------------------------------+
-* **Shared accountability** - Between industry (responsible for doing) & the FSA as regulator (responsible for checking).
-* **Digitised ‘real-time’ data by default** - 
+| Element                               | Definition                                                                                                             |
+|---------------------------------------|------------------------------------------------------------------------------------------------------------------------|
+| Shared accountability                 | Between industry (responsible for doing) & the FSA as regulator (responsible for checking).                            |
+| Digitised ‘real-time’ data by default | Collection of data at point of entry.<br> Collect once, use many.<br> Open data – sharing agreements with third parties. |
+| Tailored inspection regime            | Outcome-based; linked to the risk & charged accordingly.                                                               |
+| Modernised management                 | Digitised & automated allocation and performance management.                                                           |
+| Robust assurance regime               | Linked to intelligence-led evidence.<br> Links to third party assurance                                                 |
+| In-house capability and capacity      | Recruitment, L&D & career pathways (future resilience).<br> Retention with improved enforcement outcomes.               |
+| Transparent compliance                | Scoring for production.<br>Links to third party retailers.                                                             |
+ 
 
 To analyse the current level of alignment between the two programmes of work, four steps were taken:
 
@@ -53,6 +38,6 @@ The scorecard highlights where current Field Ops ways of working:
 The scorecard is colour-coded to create a heatmap showing where process design, technology development or implementation, and/or cultural change may be needed to level up domains and prepare them for the broader transformation aims.
 
 ### Next steps
-In many cases, increasing the use of common platforms and tools, and improved consistency of core processes would benefit Field Ops, regardless of the Ops Transformation Programme. Standardisation of core structures does not mean ignoring the very obvious variation across the food domains.
+The Alignment Scorecard should be used in conjunction with the [Service Overview](https://github.com/foundry4/fsa-field-ops-discoveries-overview/wiki/service-overview) and [Service Lifecycle](https://github.com/foundry4/fsa-field-ops-discoveries-overview/wiki/service-lifecycle). As a package, the overview and lifecycle should be used to review, refine and redesign processes from a Field Operations perspective. The scorecard should help ensure any improvement work takes the seven Future Operating Model into consideration.
 
-The Alignment Scorecard should be used in conjunction with the [Service Overview](https://github.com/foundry4/fsa-field-ops-discoveries-overview/wiki/service-overview) and [Service Lifecycle](https://github.com/foundry4/fsa-field-ops-discoveries-overview/wiki/service-lifecycle) to
+In many cases, increasing the use of common platforms and tools, and improved consistency of core processes would benefit Field Ops, regardless of the Ops Transformation Programme. Standardisation of core structures does not mean ignoring the very obvious and necessary variation at a more detailed level across the food domains.
