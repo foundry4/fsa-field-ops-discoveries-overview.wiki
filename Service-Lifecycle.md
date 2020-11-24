@@ -16,8 +16,7 @@ A recurring theme in this consolidation exercise is to identify the common basel
 These are processes completed across all food domains, although the ways of working and the tools used differ.
 The **Service Lifecycle** presents a very simplified view of these processes, stripped back to the basics.
 
-**INSERT IMAGE (TO BE ADDED BY 25/11/2020)**
-20201120_fsa_field_ops_service_lifecycle_realignment
+**INSERT IMAGE** 20201120_fsa_field_ops_service_lifecycle_realignment
 
 Click to open the service lifecycle in [Google Drive (PDF)](https://drive.google.com/file/d/1-V-bavD1cs_IjPGXerUITW0BgDtGqkh1/view?usp=sharing)
 
@@ -38,3 +37,14 @@ The Service Lifecyle should be used in conjunction with the [Service Overview](h
 The Service Overview shows that each stage of the lifecycle is made up of a number of processes. The next stage should be to map the workflows for completing each process. Mapping a standard set of workflows would give Field Ops a reference point for continuous improvement, a way to design out pain points, and a quick reference tool for onboarding new Field Ops staff.
 
 The Approvals discovery completed in August 2020 gives an example of [workflow mapping](https://github.com/foundry4/fsa-approvals/wiki/service-timeline).
+
+The key business analysis/service design takeaway from this piece of work, and the previous discoveries, is that the commonalities between food domains are greater than the differences. Putting that into practice means creating a toolkit of standardised process structures and baseline tools that can be customised to accommodate the variables.
+
+Out of the eight service lifecycle stages, the greatest variation comes in the Verification stage. There are different regulatory requirements for food traceability and animal welfare which determine different ways of auditing, inspecting and sampling/testing products. That said, this complexity should be seen as variables not a need to design standalone processes and tools.
+
+Continuous improvement should be far easier to manage and sustain by taking this "start with what's the same" approach.
+
+When re-imagining Field Ops as a service:
+* Think about it as a single end-to-end journey; think about the ongoing interactions between the FSA and the FBO rather than a sequence of standalone tasks.
+* For all food domains, be clear what information is needed to deliver "food we can trust". Then list what inspections, checks and testing is needed to collect that information. Then think about how to collect, manage, maintain, and use the information.
+* Take a step back from the current way things work. Don't think in terms of things a particular team or role does, or the current tools available; think about tasks that need doing and the required outcome.
