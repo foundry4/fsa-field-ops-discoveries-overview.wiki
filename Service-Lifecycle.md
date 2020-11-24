@@ -16,7 +16,7 @@ A recurring theme in this consolidation exercise is to identify the common basel
 These are processes completed across all food domains, although the ways of working and the tools used differ.
 The **Service Lifecycle** presents a very simplified view of these processes, stripped back to the basics.
 
-[![Service Lifecycle](uploads/20201120_fsa_field_ops_service_lifecycle_realignment.png)](https://drive.google.com/file/d/1-V-bavD1cs_IjPGXerUITW0BgDtGqkh1/view?usp=sharing)
+[![Service Lifecycle](uploads/20201120_fsa_field_ops_service_lifecycle_realignment.png)](uploads/20201120_fsa_field_ops_service_lifecycle_realignment.pdf)
 
 Click to open the service lifecycle in [Google Drive (PDF)](https://drive.google.com/file/d/1-V-bavD1cs_IjPGXerUITW0BgDtGqkh1/view?usp=sharing)
 
