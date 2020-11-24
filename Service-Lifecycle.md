@@ -42,7 +42,7 @@ The key business analysis/service design takeaway from this piece of work, and t
 
 Out of the eight service lifecycle stages, the greatest variation comes in the Verification stage. There are different regulatory requirements for food traceability and animal welfare which determine different ways of auditing, inspecting and sampling/testing products. That said, this complexity should be seen as variables not a need to design standalone processes and tools.
 
-Continuous improvement should be far easier to manage and sustain by taking this "start with what's the same" approach.
+Continuous improvement should be far easier to manage and sustain by taking this "start with what's the same" approach. It also means systems are designed to accommodate all food domains, relevant improvements can be shared, and there is greater clarity around very specific use cases. 
 
 When re-imagining Field Ops as a service:
 * Think about it as a single end-to-end journey; think about the ongoing interactions between the FSA and the FBO rather than a sequence of standalone tasks.
