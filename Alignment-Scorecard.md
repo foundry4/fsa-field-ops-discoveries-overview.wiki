@@ -1,8 +1,10 @@
 ## Finding a common direction of travel
 As part of consolidating the five previous discoveries, the Field Ops Discoveries Overview has assessed the level of alignment between Field Operations and the ongoing Operations Transformation Programme. The hope is to ensure short- and longer-term projects to improve processes, procedures and technology do not duplicate or contradict one another, and to steer work towards a common set of outcomes for the FSA and food business operators.
 
+### Mission
 The primary common denominator for all work at the FSA is the mission statement, "**Food we can trust**". All activity should ultimately feed into achieving that goal. 
 
+### Vision
 A second common principle is the ambition to become a "**modern regulator**". This provides a vision that both Ops Transformation and Field Operations through Continuous Improvement are working towards. While Field Ops Continuous Improvement are iterating the current tools and processes, Ops Transformation has defined **seven elements** that make up its **Future Delivery Model**.
 
 These elements are:
@@ -16,7 +18,7 @@ These elements are:
 | In-house capability and capacity      | Recruitment, L&D & career pathways (future resilience).<br> Retention with improved enforcement outcomes.               |
 | Transparent compliance                | Scoring for production.<br>Links to third party retailers.                                                             |
  
-
+### Creating a baseline for aligning programmes of work
 To analyse the current level of alignment between the two programmes of work, four steps were taken:
 
 * We defined a **lifecycle** that covers the key activities completed by Field Ops, from initial engagement and onboarding to enforcement and offboarding.
