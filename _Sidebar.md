@@ -10,12 +10,12 @@
 **Discovery**
 
 - [Scope](scope-and-drivers)
-- [Commentary](commentary)
+- [Playback](Playback)
+- [Themes](themes)
 - Recommendations 
   - [Continuous Improvement](continuous-improvement)
   - [Pathways](pathways)
   - [Backlog](backlog)
-- [Risks](risks)
 
 **Outputs**
 
