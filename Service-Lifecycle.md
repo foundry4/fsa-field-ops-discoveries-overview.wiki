@@ -3,7 +3,7 @@ The five discoveries completed between August 2019 and August 2020 consciously f
 
 We now need to bring those component parts together in a way that **puts the focus on the lifecycle of interactions between the FSA and an FBO**, and **avoids putting boundaries around the teams** that carry out specific processes and tasks. 
 
-A recurring theme in this consolidation exercise is to identify the common baseline and then apply the variables. The same principle has been applied in creating the service lifecycle which has been simplified to eight core processes:
+A recurring theme in this consolidation exercise is to identify the common baseline and then apply the variables. The same principle has been applied in creating **the service lifecycle which has been simplified to eight core processes**:
 * **Engagement** - stakeholder management activities.
 * **Onboarding** - setting up a new FBO and adding them to the programme of official controls.
 * **Plan operations** - long term inspection regimes and resource management; short-term scheduling.
