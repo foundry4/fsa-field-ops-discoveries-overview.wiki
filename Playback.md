@@ -22,15 +22,15 @@ Below are links to the start of key sections within each show and tell recording
 
 ### Week 2: Sense-making
 
-| Description                      | Show and Tell                                                | Links                                                        |
-| -------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| Week 2 Overview                  | [1m52s](https://drive.google.com/file/d/1CbnRKfwIIT4fy4Rz6RLAZQ5TNA85JWpZ/view?t=1m52s) | [Slides](https://docs.google.com/presentation/d/1FIqT6-MKGWI3Pw-xqomq5N8nMV55g3nFZbkq_w7Nb-w/edit#slide=id.g9f765f1e7e_0_26) |
-| Delivery Context                 | [3m51s](https://drive.google.com/file/d/1CbnRKfwIIT4fy4Rz6RLAZQ5TNA85JWpZ/view?t=3m51s) | [Slides](https://docs.google.com/presentation/d/1FIqT6-MKGWI3Pw-xqomq5N8nMV55g3nFZbkq_w7Nb-w/edit#slide=id.ga9d930667f_0_10) / Notes |
-| Commonalities                    | [9m28s](https://drive.google.com/file/d/1CbnRKfwIIT4fy4Rz6RLAZQ5TNA85JWpZ/view?t=9m28s) | [Slides](https://docs.google.com/presentation/d/1FIqT6-MKGWI3Pw-xqomq5N8nMV55g3nFZbkq_w7Nb-w/edit#slide=id.g9f765f1e7e_0_129) / [Notes](commonalities) |
-| Service Lifecycle - Introduction | [17m14s](https://drive.google.com/file/d/1CbnRKfwIIT4fy4Rz6RLAZQ5TNA85JWpZ/view?t=17m14s) | [Slides](https://docs.google.com/presentation/d/1FIqT6-MKGWI3Pw-xqomq5N8nMV55g3nFZbkq_w7Nb-w/edit#slide=id.g9f765f1e7e_0_135) / [Notes](service-lifecycle) |
-| Service Alignment                | [32m48s](https://drive.google.com/file/d/1CbnRKfwIIT4fy4Rz6RLAZQ5TNA85JWpZ/view?t=32m48s) | [Slides](https://docs.google.com/presentation/d/1FIqT6-MKGWI3Pw-xqomq5N8nMV55g3nFZbkq_w7Nb-w/edit#slide=id.ga73922f65f_1_12) / [Notes](alignment-scorecard) |
-| Opportunities                    | [43m13s](https://drive.google.com/file/d/1CbnRKfwIIT4fy4Rz6RLAZQ5TNA85JWpZ/view?t=43m13s) | [Slides](https://docs.google.com/presentation/d/1FIqT6-MKGWI3Pw-xqomq5N8nMV55g3nFZbkq_w7Nb-w/edit#slide=id.g9f765f1e7e_0_141) / Notes |
-| Week 2 Stakeholder Feedback      | [56m3s](https://drive.google.com/file/d/1CbnRKfwIIT4fy4Rz6RLAZQ5TNA85JWpZ/view?t=56m3s) |                                                              |
+| Description                 | Show and Tell                                                | Links                                                        |
+| --------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
+| Week 2 Overview             | [1m52s](https://drive.google.com/file/d/1CbnRKfwIIT4fy4Rz6RLAZQ5TNA85JWpZ/view?t=1m52s) | [Slides](https://docs.google.com/presentation/d/1FIqT6-MKGWI3Pw-xqomq5N8nMV55g3nFZbkq_w7Nb-w/edit#slide=id.g9f765f1e7e_0_26) |
+| Delivery Context            | [3m51s](https://drive.google.com/file/d/1CbnRKfwIIT4fy4Rz6RLAZQ5TNA85JWpZ/view?t=3m51s) | [Slides](https://docs.google.com/presentation/d/1FIqT6-MKGWI3Pw-xqomq5N8nMV55g3nFZbkq_w7Nb-w/edit#slide=id.ga9d930667f_0_10) / Notes |
+| Commonalities               | [9m28s](https://drive.google.com/file/d/1CbnRKfwIIT4fy4Rz6RLAZQ5TNA85JWpZ/view?t=9m28s) | [Slides](https://docs.google.com/presentation/d/1FIqT6-MKGWI3Pw-xqomq5N8nMV55g3nFZbkq_w7Nb-w/edit#slide=id.g9f765f1e7e_0_129) / [Notes](commonalities) |
+| Service Lifecycle           | [17m14s](https://drive.google.com/file/d/1CbnRKfwIIT4fy4Rz6RLAZQ5TNA85JWpZ/view?t=17m14s) | [Slides](https://docs.google.com/presentation/d/1FIqT6-MKGWI3Pw-xqomq5N8nMV55g3nFZbkq_w7Nb-w/edit#slide=id.g9f765f1e7e_0_135) / [Notes](service-lifecycle) |
+| Service Alignment           | [32m48s](https://drive.google.com/file/d/1CbnRKfwIIT4fy4Rz6RLAZQ5TNA85JWpZ/view?t=32m48s) | [Slides](https://docs.google.com/presentation/d/1FIqT6-MKGWI3Pw-xqomq5N8nMV55g3nFZbkq_w7Nb-w/edit#slide=id.ga73922f65f_1_12) / [Notes](alignment-scorecard) |
+| Opportunities               | [43m13s](https://drive.google.com/file/d/1CbnRKfwIIT4fy4Rz6RLAZQ5TNA85JWpZ/view?t=43m13s) | [Slides](https://docs.google.com/presentation/d/1FIqT6-MKGWI3Pw-xqomq5N8nMV55g3nFZbkq_w7Nb-w/edit#slide=id.g9f765f1e7e_0_141) / Notes |
+| Week 2 Stakeholder Feedback | [56m3s](https://drive.google.com/file/d/1CbnRKfwIIT4fy4Rz6RLAZQ5TNA85JWpZ/view?t=56m3s) |                                                              |
 
 ### Week 3: Recommendations
 
