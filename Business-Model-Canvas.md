@@ -202,7 +202,7 @@ The end-to-end range of inspection service activities is captured in the service
 - Record safety observations
 - Capture food safety data
 
-Field Ops does carry out [other jobs](https://docs.google.com/presentation/d/19zRoWxG2335QL2xa9KLkzEnSAVQRfuNgZZwmBb5VDEM/edit#slide=id.ga73922f65f_0_32) that as part of their administration and management / governance of the service, and other departments (such as IT) carry out essential activities that enable service provision. These all support 
+Field Ops does carry out [other jobs](https://docs.google.com/presentation/d/19zRoWxG2335QL2xa9KLkzEnSAVQRfuNgZZwmBb5VDEM/edit#slide=id.ga73922f65f_0_32) that as part of their administration and management / governance of the service, and other departments (such as IT) carry out essential activities that enable service provision. 
 
 ### Key Partnerships
 
@@ -224,15 +224,17 @@ Outside of the FSA, Field Ops have a variable relationship with other supply cha
 
 ### Cost Structure
 
-Staff and contractor resourcing is the largest single cost driver for Field Ops Inspections. 
+Staff and contractor **resourcing** is the largest single cost driver for Field Ops Inspections. A third party service delivery partner provides over half of Field Operations front line. 
 
 ### Revenue Streams
 
-The FSA is not a commercial organisation but it does generate income to offset the cost of delivering official controls. 
+The FSA is not a commercial organisation but it does generate income to offset the cost of delivering official controls, separate to central government spend allocation. 
 
-Chargeable inspection activity
+* There is legal provision for the FSA to **charge for inspection activities**. 
 
-Approval advisory visits
+* In 2019 the FSA switched to chargeable **approval advisory visits**.
+
+Operating processes and systems have been put in place to raise, account for and recover these costs, which create additional complexity around key value stream activities. 
 
 
 
