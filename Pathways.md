@@ -14,7 +14,7 @@ Recommendations have been considered on the basis that they meet the following c
 
 The recommendations emphasise the commonalities that exist across the inspection domains, as described in the [service lifecycle](service-lifecycle).
 
-Building out from this common spine will ensure a consistent set of base requirements for tools and products that are used to support inspections delivery, while mitigating the risk of a proliferation of niche or bespoke solutions. 
+Building out from this [common spine](https://docs.google.com/presentation/d/1FIqT6-MKGWI3Pw-xqomq5N8nMV55g3nFZbkq_w7Nb-w/edit#slide=id.ga1f78eac15_0_1428) will ensure a consistent set of base requirements for tools and products that are used to support inspections delivery, while mitigating the risk of a proliferation of niche or bespoke solutions. 
 
 Consistent grounding leaves capacity for Field Ops to more efficiently manage the exceptions and variations as needed.  
 
