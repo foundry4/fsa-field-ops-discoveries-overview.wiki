@@ -6,6 +6,10 @@ The recommendations provide practical next steps for building a consistent and c
 
 Previous discoveries have yielded a wide range of recommendations at strategic and operational levels. This review does not simply rank from those, but uses the following key criteria to shape a recommendations programme that can be owned and driven forward by Field Ops Continuous Improvement. 
 
+Recommendations have been considered on the basis that they meet the following criteria:
+1. Aligns service delivery across inspection domains
+2. Makes progress for Continuous Improvement and ready for Transformation
+
 ### Aligns service delivery across inspection domains
 
 The recommendations emphasise the commonalities that exist across the inspection domains, as described in the [service lifecycle](service-lifecycle).
@@ -14,7 +18,7 @@ Building out from this common spine will ensure a consistent set of base require
 
 Consistent grounding leaves capacity for Field Ops to more efficiently manage the exceptions and variations as needed.  
 
-As part of the alignment strategy, a goal is to ensure comparable maturity across inspection domains. The intention is to not only close, but to level up the technological and operational playing field so that Meat, Dairy and Wine inspections can move forward from a modern digital starting point.
+As part of the alignment strategy, a goal is to ensure comparable [maturity across inspection domains](alignment-scorecard). The intention is to not only close, but to level up the technological and operational playing field so that Meat, Dairy and Wine inspections can move forward from a modern digital starting point.
 
 ### Makes progress for Continuous Improvement and ready for Transformation
 
