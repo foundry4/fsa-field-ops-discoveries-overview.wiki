@@ -16,7 +16,7 @@ Consistent grounding leaves capacity for Field Ops to more efficiently manage th
 
 As part of the alignment strategy, a goal is to ensure comparable maturity across inspection domains. The intention is to not only close, but to level up the technological and operational playing field so that Meat, Dairy and Wine inspections can move forward from a modern digital starting point.
 
-### Progress for Continuous Improvement and ready for Transformation
+### Make progress for Continuous Improvement and ready for Transformation
 
 The recommendations are intended to keep Field Ops moving forward, while getting into a good shape to be Transformation-ready.  
 
@@ -38,5 +38,5 @@ The recommendations are grouped into three core pathways to support transition t
    1. Increasing the responsibility that FBOs can take for their role in delivering food safety
    2. Giving the FSA and FBOs tools that enable better self-governance
    3. Equipping Field Ops frontline workers with the resources to confidently exercise their official controls duties
-3. Cost Management
+3. Cost Efficiency
    1. Understanding bottom line impacts of operations
