@@ -1,6 +1,6 @@
 ## Using the Business Model Canvas
 
-The past discoveries into the end-to-end provision of Field Ops inspections services has exposed an extensive and complex mix of challenges, opportunities, capabilities and constraints. The business model canvas is a tool to provide clarity about the service value stream, including: 
+The past discoveries into the end-to-end provision of Field Ops inspections services has exposed an extensive and complex mix of challenges, opportunities, capabilities and constraints. The business model canvas is a tool to provide **clarity and strategic focus** about the service value stream, including: 
 
 1. [customers](#customer-segments)
 2. [value proposition](#value-proposition)
@@ -19,13 +19,15 @@ The canvas is a
 * deliberately lightweight, high-level perspective. Once validated within the organisation it should be used to provide strategic direction to the Continuous Improvement programme. 
 * living document that reflects the state and ambition of service delivery. As the Future Operating Model is ratified, the canvas should be revisited for elements that are no longer relevant or that will need to be adapted. This can help with gap analysis, impact assessment and future change planning. 
 
+Jump to [Mission](#mission) | [Customer Segments](#customer-segments) | [Value Proposition](#value-proposition) | [Channels](#channels) | [Customer Relationships](#customer-relationships) |[Key Resources](#key-resources) |[Key Activities](#key-activities)| [Key Partnerships](#key-partnerships) |[Cost Structure](#cost-structure) |[Revenue Streams](#revenue-streams)
+
 ### About Language and the Canvas
 
 The business model canvas was originally designed for startups and commercial organisations, but has been widely adopted in other mission-driven sectors - either directly or with some [adaptations](https://www.strategyzer.com/blog/posts/2016/2/24/the-mission-model-canvas-an-adapted-business-model-canvas-for-mission-driven-organizations). 
 
-This origin certainly influences the language used in the canvas, particularly when talking about building blocks such as customer segments and [relationships](#customer-relationships), supply chain [partnerships](#partnerships), [resources](key-resources) and [value propositions](#value-propositions). This in no way diminishes the idea that the same building blocks are necessary and present in the design and provision of government services, and that the tool can be used to provide strategic clarity and focus for FSA and Field Ops. 
+This origin certainly influences the language used in the canvas, particularly when talking about building blocks such as [customer segments](#customer-segments) and [relationships](#customer-relationships), supply chain [partnerships](#partnerships), [resources](key-resources) and [value propositions](#value-propositions). This in no way diminishes the idea that the same building blocks are necessary and present in the design and provision of government services, and that the tool can be used to provide strategic clarity and focus for FSA and Field Ops. 
 
-More information on using the business model canvas can be found on [strategyzer.com](https://www.strategyzer.com/resources/canvas-tools-guides), the website of the tool’s designer.
+*More information on using the business model canvas can be found on [strategyzer.com](https://www.strategyzer.com/resources/canvas-tools-guides), the website of the tool’s designer.*
 
 [![FSA Field Ops Business Model Canvas](uploads/fsa-fops-business-model.jpg)](uploads/fsa-fops-business-model.jpg)
 
