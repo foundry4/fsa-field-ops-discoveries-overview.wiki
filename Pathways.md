@@ -28,15 +28,84 @@ This are also explicitly not about doing the kind of work that should fall withi
 
 ## Pathways
 
-The recommendations are grouped into three core pathways to support transition to modern regulatory operations. They are designed to fit into existing organisational agendas rather than to raise a new set of competing priorities. 
+The recommendations are grouped into three core pathways to support transition to modern regulatory operations. 
 
-1. Continuous Improvement
-   1. A single coherent programme
-   2. Improved decision making and governance
-   3. Better evidence for business cases and means to assess impact
-2. Shared Accountability
-   1. Increasing the responsibility that FBOs can take for their role in delivering food safety
-   2. Giving the FSA and FBOs tools that enable better self-governance
-   3. Equipping Field Ops frontline workers with the resources to confidently exercise their official controls duties
-3. Cost Efficiency
-   1. Understanding bottom line impacts of operations
+1. [Continuous Improvement](#pathway-1-continuous-improvement)
+2. [Shared Accountability](#pathway-2-shared-accountability)
+3. [Cost Efficiency](#pathway-3-cost-efficiency)
+
+They are designed to fit into existing organisational agendas rather than to raise a new set of competing priorities. 
+
+### Pathway 1: Continuous Improvement 
+
+#### Goals
+
+1. A single coherent strategic change programme for Field Ops
+2. Improved decision making and governance
+3. Better evidence for business cases and the means to assess impact
+
+#### Recommendations
+
+1. Map inspection processes and outcomes
+2. Define metrics for operational outcomes
+3. Embed domain alignment into change process
+4. Standardise operational planning model
+5. Roll out activity logging
+
+#### Strategic  Alignment
+
+This pathway aligns with the following Ops Transformation [Seven Elements](alignment-scorecard#vision) of the future delivery model.
+
+- Modernised management
+- Robust assurance regime
+- Transparent compliance
+- In-house capability and capacity
+
+[![Pathway 1: Continuous Improvement](uploads/1-continuous-improvement.png)](1-continuous-improvement)
+
+### Pathway 2: Shared Accountability
+
+#### Goals
+
+1. Increasing the responsibility that FBOs can take for their role in delivering food safety
+2. Giving the FSA and FBOs tools that enable better self-governance
+3. Equipping Field Ops frontline workers with the resources to confidently exercise their official controls duties
+
+#### Recommendations
+
+1. Standardise FBO profiles
+2. Set up for online registration
+3. Extend FBO self administration online
+#### Strategic  Alignment
+
+This pathway aligns with the following Ops Transformation [Seven Elements](alignment-scorecard#vision) of the future delivery model.
+
+- Shared accountability between industry and the FSA
+- Tailored inspection regime
+- Digitised real time data by default
+
+[![Pathway 2: Shared Accountability](uploads/2-shared-accountability.png)](2-shared-accountability)
+
+### Pathway 3: Cost Efficiency
+
+#### Goal
+
+- Measuring bottom line impacts of operations
+
+#### Recommendations
+
+1. Stop meat plant advisory visits
+2. Assess full cost of charging
+
+#### Strategic  Alignment
+
+This pathway aligns with the following Ops Transformation [Seven Elements](alignment-scorecard#vision) of the future delivery model.
+
+- Shared accountability between industry and the FSA
+- Tailored inspection regime
+- Modernised management
+
+[![Pathway 3: Cost Efficiency](uploads/3-cost-efficiency.png)](3-cost-efficiency)
+
+
+
