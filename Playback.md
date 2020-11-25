@@ -1,4 +1,4 @@
-Each week we play back a different aspect of the discovery review, setting out the [context](week-1-context) (week 1), [analysis](week-2=sense-making) (week 2) and [recommendations](week-3-recommendations) (week 3) for FSA Field Ops. 
+Each week we play back a different aspect of the discovery review, setting out the [context](#week-1-context) (week 1), [analysis](#week-2=sense-making) (week 2) and [recommendations](#week-3-recommendations) (week 3) for FSA Field Ops. 
 
 A lot of detail is provided in these stakeholder session. 
 
