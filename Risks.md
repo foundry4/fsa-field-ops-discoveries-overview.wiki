@@ -1,0 +1,13 @@
+- View of customer - consensus behaviour change
+- Dependency on Ops Transformation / Clear and accepted future operating model
+- Total cost of COTS
+  - Single mega-app or multiple
+  - Multiple interface points
+- Consistent tools for flexible workforce
+- Absence of functional process maps 
+  - Identifying and align to jobs for apps to do
+  - measuring change success 
+- Change fatigue
+  - Stakeholder groups impact
+- Delivering at pace
+- Continue to operate in silos
