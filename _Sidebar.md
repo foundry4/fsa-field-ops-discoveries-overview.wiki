@@ -2,7 +2,7 @@
 
 - [Home](home)
 - [Methodology](methodology)
-- [Principles](principles)
+- [Principles](discovery-principles)
 - [Team](team)
 - [Timeline & ceremonies](timeline-and-ceremonies)
 - [Show & tells](show-and-tells)
@@ -16,6 +16,7 @@
   - [Continuous Improvement](continuous-improvement)
   - [Pathways](pathways)
   - [Backlog](backlog)
+- [Principles](delivery-principles)
 
 **Outputs**
 

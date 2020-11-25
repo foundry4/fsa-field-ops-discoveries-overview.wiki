@@ -32,7 +32,7 @@ These common challenges can be observed in a range of dimensions across inspecti
 
 The historical legacy of how the Food Standards Agency has increased its scope from meat inspections influences how staff behave and teams operate. 
 
-Local innovation and problem solving is strong, and heavily network based - personal connections can be effective in getting things done. This comes at the expense of a national service-wide approach. Logistics patterns are more complicated as a result, and service delivery (including the food business operators experience) is inconsistent. 
+Inspection Team Leaders are empowered to manage resourcing at a cluster level. Local innovation and problem solving flourishes as peer networks support each other - personal connections can be effective in getting things done. This comes at the expense of a national and service-wide approach to inspections delivery. Logistics patterns are more complicated as a result, and service delivery (including the food business operators experience) is inconsistent. 
 
 Despite the Manual of Official Controls, guidance is neither common or clear. Staff and contractor onboarding is inconsistent.  Frontline practice is evolved and handed down locally. 
 
