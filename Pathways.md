@@ -44,7 +44,7 @@ They are designed to fit into existing organisational agendas rather than to rai
 
 #### Goals
 
-1. A single coherent strategic change programme for Field Ops
+1. A single coherent operational change programme for Field Ops
 2. Improved decision making and governance
 3. Better evidence for business cases and the means to assess impact
 
