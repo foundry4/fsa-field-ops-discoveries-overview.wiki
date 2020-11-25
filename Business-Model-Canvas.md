@@ -99,54 +99,110 @@ This is of direct interest to consumers, but also of producers and supply chain 
 
 ### Channels
 
-Face-to-face
+Field Ops primary means of interaction with food business operators is through direct, on-premise contact (by Inspection Team Leaders and auditors occasionally, but usually inspectors and vets).  
 
-FSA website
+**Face-to-face (on-premise)**
 
-Letters and email
+- Potential to create and sustain a positive and responsive relationship. 
+- Highly intensive, potentially emotional and slow paced. 
+- Very dependent on local knowledge and personal relationships. 
+- Further removed from the FSA because of the scale of service delivery partner contractors that are involved. 
+- Potentially intrusive/disruptive where the FSA has an ongoing presence on premises
 
-Premise-based tools (day book, statement of resources, condition records)
+Premise-based tools (day book, statement of resources, condition records) are critical for sharing data between field operatives and businesses. 
+
+**Letters and email**
+
+Formal communication, including official records of compliance outcomes and enforcement, are delivered by letter or email. An unstructured and dispersed archive of correspondence exists between an FBO and the different teams and individuals (within and outside of Field Ops) that it has contact with. 
+
+**FSA website**
+
+- The FSA website is the main repository for information and guidance for businesses and consumer.  GOV.UK signposts towards here. 
+
+- The website also includes research and trial reports. 
 
 ### Customer Relationships
 
-Face of the FSA
+Field Ops personnel wear many different hats that result in a complex and often guarded relationship between the FSA and food businesses. As the **face of the FSA** with a direct connection with businesses, they are critical in setting the tone of the relationship.
 
-Competent Authority
+**Competent Authority**
 
-Advisor
+- The FSA has a formal relationship with FBOs to monitor approved activities. It needs to be impartial, independent and trusted. 
+- The relationship is not optional. It is governed by many pieces of legislation. 
+- The FBO may be dealing with multiple Competent Authorities if they conduct multiple approved activities. The FSA may have 'peer' relationships with other Competent Authorities. Together, these Competent Authorities manage the food safety assurance experience of FBOs. 
+- The relationship of Competent Authority is necessary but not often welcome for FBOs. 
+- FBOs may be charged for Competent Authority activities.
 
-Enforcer
+**Advisor**
+
+- FBOs want to leverage the expertise of FSA vets and inspectors to help them shape their operations to deliver food that builds consumer confidence. 
+
+- The FSA can advise about the standards that need to be met, but not really about the operational mechanisms that FBOs could adopt. This creates some tension for the FSA about how far it can fulfil this relationship. 
+
+- This is an informal relationship that the FSA has with FBOs. 
+
+- Meat inspection is more formal than wine inspection, which errs towards guidance and advice. 
+
+- The Advisor relationship  is overshadowed by Competent Authority and Enforcer relationship, which can undermine the potential for positive collaboration. 
+
+
+**Enforcer**
+
+* Field Ops are the frontline enforcers or guardians of food standards. These are set externally by legislation and policymakers.
 
 ### Key Resources
 
-Qualified workforce
+**Qualified workforce**
 
-Food Business Profiles and History
+- Vets, inspectors and auditors who carry out inspection activities.
+- Includes a significant outsourced population, supplied by Service Delivery Partner. A lot of the skills and knowledge sit outside the FSA. 
+- Need to be seen by FBOs as reliable experts in their field. 
+- Onboarding and training is not always effective to maintain consistent standards.
+- Operational structure and geographical boundaries are not well aligned across inspection domains.
 
-Food Chain Information
+**Food Business Profiles and History**
 
-Animal Condition Information
+- This is necessary for segmentation and planning, including inspection preparation. 
 
-Official Guidance
+- Some form of profile is maintained by each inspection domain for relevant FBOs. There is little consistency across Field Ops of the FBO. Core data for meat plants is captured in the Establishments & People system.
+
+- Associated information would include Statements of Resource, audit and other inspection reports, as well as enforcement history.
+
+- Profiles are maintained separately by the Service Delivery Partner, partly because of the lack of information sharing with the FSA.
+
+
+**Food Chain Information**
+
+* Critical for traceability and provenance (across all food domains). 
+* Data capture is not well standardised.
+* Relies on industry compliance and tooling. 
+
+**Animal Condition Information**
+
+* Critical for animal welfare monitoring, and used in conjunction with traceability intelligence. 
+
+**Official Guidance**
+
+- Key guidance include Meat Industry Guide, Manual for Official Controls and the related forms and supporting notes. No significant issues for finding the right information. 
+
+- The FSA has full content ownership, but for individual official documents, internal ownership is not always clear. This affects maintenance and consistency of tone.
 
 ### Key Activities
 
-Provide guidance to FBOs about meeting food safety standards and requirements
+The end-to-end range of inspection service activities is captured in the service [overview](service-overview) and [lifecycle](service-lifecycle).  The key activities that directly contribute to the delivery of the [value proposition](#value-proposition) are to 
 
-Approve (and decommission) businesses for food production activities
+- Provide guidance to FBOs about meeting food safety standards and requirements
+- Approve (and decommission) businesses for food production activities
+- Maintain register of food business operators
+- - Combines information about legal entities, approved activities and premises. 
+  - Impacts the inspection programme - including who needs to be inspected and when. This has a knock-on for resourcing and scheduling.
+  - An accurate register is a foundation for business transparency and consumer trust.
+  - It becomes the basis of the relationship with FBOs. 
+- Observe welfare and safety standards are being met during the food production process
+- Record safety observations
+- Capture food safety data
 
-Maintain register of food business operators
-
-- Combines information about legal entities, approved activities and premises. 
-- Impacts the inspection programme - including who needs to be inspected and when. This has a knock-on for resourcing and scheduling.
-- An accurate register is a foundation for business transparency and consumer trust.
-- It becomes the basis of the relationship with FBOs. 
-
-Observe welfare and safety standards are being met during the food production process
-
-Record safety observations
-
-Capture food safety data
+Field Ops does carry out [other jobs](https://docs.google.com/presentation/d/19zRoWxG2335QL2xa9KLkzEnSAVQRfuNgZZwmBb5VDEM/edit#slide=id.ga73922f65f_0_32) that as part of their administration and management / governance of the service, and other departments (such as IT) carry out essential activities that enable service provision. These all support 
 
 ### Key Partnerships
 
