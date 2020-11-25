@@ -94,7 +94,7 @@ This pathway aligns with the following Ops Transformation [Seven Elements](align
 
 #### Goal
 
-- Measuring bottom line impacts of operations
+- Understanding bottom line impacts of operations
 
 #### Recommendations
 
