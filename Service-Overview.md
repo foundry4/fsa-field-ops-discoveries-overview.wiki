@@ -29,7 +29,7 @@ The simplified service lifecycle comprises eight core processes:
 
 ### Using the service overview
 The service overview shows:
-* The stage in the **service lifecyle**.
+* The stage in the service lifecycle.
 * The relevant **service 'practice'** - e.g. stakeholder management, change management.
 * **Process** - the high-level processes that make up part or all of the service.
 * **Job to be done** - the tasks that need to be completed to deliver part or all of the process.
