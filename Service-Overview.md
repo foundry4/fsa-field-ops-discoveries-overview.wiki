@@ -37,16 +37,18 @@ The service overview shows:
 * **Value** - How completing the task adds value to the FSA and/or the FBO.
 * **Baseline requirements** - The essential user needs to complete the task.
 
-Tick boxes show whether the task is relevant to Dairy, Meat, and/or Wine. This does not mean processes and tools should be developed for single domains; it simply marks out the primary use case but may be extendable to all domains.
+Tick boxes show whether the task is relevant to Dairy, Meat, and/or Wine. This does not mean processes and tools should be developed for single domains; it simply marks out the primary use case but may be extendable to all domains. This supports the idea of building processes and tools for Field Ops as a whole and customising field-level details where necessary. The result should be greater efficiency from having a wider user base, and more joined-up data across Field Ops that is easier to extract and re-use.
 
 The service overview also shows a list of current jobs to be done, extracted from the previous discoveries and aligned to show similar tasks across Dairy, Meat and Wine. 
-Finally, it shows where the current task sits in the Service Value Chain originally defined by Deloitte in 2018 as part of the Ops Transformation Programme. These reflect the current, predominantly team-based responsibilities rather than the process-first approach being advocated in this project.
+
+Finally, the overview shows where the current task sits in the Service Value Chain originally defined by Deloitte in 2018 as part of the Ops Transformation Programme. The value chain reflects the current, predominantly team-based responsibilities rather than the process-first, end-to-end journey approach being advocated in this consolidation project.
 
 ### Next steps
-Each of the eight core processes contains a number of workflows - the steps to achieve a specified outcome.
-We have mapped some of these core processes as part of the previous discoveries, particularly for Approvals.
-Process and workflow mapping should be completed across the service lifecycle.
+We know that each of the eight core processes contains a number of workflows - the steps to achieve a specified outcome (e.g. Create an inspection report; Update a rota).
 
-Mapping to this level makes it easier to spot and discuss where a process could be improved and/or where the cause of a problem might lie. The process can then be 're-wired' and improved either through process redesign, revising working practices, using technology, or a combination of these.
+We mapped some of these workflows as part of the previous discoveries, particularly for Approvals where we mapped 16 sub-process workflows.
+Workflow mapping should be completed across the service lifecycle. For each food domain, the starter questions should be: "Do we carry out this process?"; "What tasks do we carry out to complete the process?"; and "How do we carry out those tasks?". 
 
-The process and workflow maps become an ongoing reference for continuous improvement, and a tool for bringing new team members up to speed.
+Mapping to this level makes it easier to spot and discuss where a process could be improved and/or where the cause of a bottleneck or problem might lie. The process can then be 're-wired' and improved either through process redesign, revising working practices, using technology, or a combination of these.
+
+The process and workflow maps become an ongoing reference for continuous improvement, and a tool for bringing new team members up to speed. Diagrams should be iterated in sync with process and technology changes. They can become a core part of the Field Ops toolkit.
