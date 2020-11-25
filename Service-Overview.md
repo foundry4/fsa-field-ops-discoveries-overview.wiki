@@ -9,7 +9,8 @@ Each blueprint remains valid when reviewing the corresponding component of the s
 The **Service Overview** has now been produced to create a consolidated, end-to-end view of the service.
 Click to open the service overview in:
 * [Google Sheets](https://docs.google.com/spreadsheets/d/14JdfEuzPTjInvq3al-ir1_F9_cank4GjFu-AcRTdf1I/edit?usp=sharing)
-* Excel (TO BE ADDED BEFORE WED 25/11/20)
+* [Excel](uploads/20201125-field-ops-discoveries-service-overview.xlsx)
+* [PDF](uploads/20201125-field-ops-discoveries-service-overview.pdf)
 
 ### Finding the commonalities
 To assist with service design between Field Ops and Digital, the Service Overview presents a simplified view of Operations. 
