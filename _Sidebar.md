@@ -17,7 +17,7 @@
   - [1 Continuous Improvement](pathway-1-continuous-improvement)
   - [2 Shared Accountability](pathway-2-shared-accountability)
   - [3 Cost Efficiency](pathway-3-cost-efficiency)
-- [Principles](delivery-principles)
+- [Delivery Principles](delivery-principles)
 
 **Outputs**
 
