@@ -40,7 +40,7 @@ The recommendations are grouped into three core pathways to support transition t
 
 They are designed to fit into existing organisational agendas rather than to raise a new set of competing priorities. 
 
-[![Roadmap](uploads/roadmap.png)](roadmap)
+![Roadmap](uploads/roadmap.png)
 
 
 

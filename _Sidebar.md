@@ -12,10 +12,11 @@
 - [Scope](scope-and-drivers)
 - [Playback](Playback)
 - [Themes](themes)
-- Recommendations 
-  - [Continuous Improvement](continuous-improvement)
-  - [Pathways](pathways)
-  - [Backlog](backlog)
+- [Recommendations](recommendations) 
+  - [Roadmap](pathways)
+  - [1 Continuous Improvement](pathway-1-continuous-improvement)
+  - [2 Shared Accountability](pathway-2-shared-accountability)
+  - [3 Cost Efficiency](pathway-3-cost-efficiency)
 - [Principles](delivery-principles)
 
 **Outputs**
