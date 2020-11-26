@@ -24,7 +24,7 @@
 * [Outputs](outputs)
 * [Business Model](business-model-canvas)
 * [Alignment Scorecard](alignment-scorecard)
-* [Macro Framework](macro-comparison)  
+* [Commonalities](commonalities)  
 * [Service Overview](service-overview)
 * [Service Lifecycle](service-lifecycle)
 * [Technology Overlay](technology-overlay)
