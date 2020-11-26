@@ -56,7 +56,7 @@ Any improvement initiative should be understood for what impact it may have on f
 
 #### Other Customer Segments
 
-**Consumers** 
+##### Consumers 
 
 These are recognised as a customer segment of interest, but there is no real regular contact between Field Ops and consumers.  While the mission talks broadly about using the FSA’s expertise and influence so that the “people“ can buy and eat food they trust, this is too broad a population to provide clarity or focus for Field Ops. 
 
@@ -65,7 +65,7 @@ These are recognised as a customer segment of interest, but there is no real reg
 
 Their voice and commercial stake directly impacts how Food Business Operators - the target segment - may respond to policy and procedural changes that the FSA imposes. 
 
-##### Other Government Departments
+**Other Government Departments**
 
 The FSA provide and deliver services on behalf of DEFRA and that local authorities use. Field Ops workforce are at the frontline of processing and capturing samples from and data about Food Business Operators, as well as operational data for cost recovery. While there may be service level agreements in place, to avoid confusion, it may be more useful to think of Other Government Departments as supply chain partners. 
 
@@ -81,19 +81,21 @@ Focussing on internal customers means you end up not focussing on your real cust
 
 ### Value Proposition
 
-The value proposition underpins and bounds why the inspection service exists and what it seeks to deliver. The value proposition is only meaningful in the context of the customer segments that they are delivered to - in this case Food Business Operators. 
+The value proposition underpins and bounds why the inspection service exists and what it seeks to deliver. 
+
+- The value proposition is *only meaningful in context* of the customer segments that they are delivered to - in this case Food Business Operators. 
 
 The proposition sits within the mission of delivering “food we can trust” and can be captured in three key statements :
 
-**Enable consumer confidence in food businesses**
+#### Enable consumer confidence in food businesses
 
 Food businesses are looking for a badge of honour that stands them apart in the market.  Consumers want independent assurance that their suppliers adhere to expected standards.  The FSA are the competent authority that provides that assurance. 
 
-**Enable supply chain transparency and accountability through traceability monitoring**
+#### Enable supply chain transparency and accountability through traceability monitoring
 
 For FBOs, this supports their inputs as well as their outcomes. 
 
-**Safeguard animal welfare in the food production cycle**
+#### Safeguard animal welfare in the food production cycle
 
 This is of direct interest to consumers, but also of producers and supply chain providers to Food Business Operators and their market (including retailers). Field Ops observe animal safety practice and observe, record and communicate condition information that is used across the supply chain for pricing as well as herd health management.  
 
@@ -103,7 +105,7 @@ This is of direct interest to consumers, but also of producers and supply chain 
 
 Field Ops primary means of interaction with food business operators is through direct, on-premise contact (by Inspection Team Leaders and auditors occasionally, but usually inspectors and vets).  
 
-**Face-to-face (on-premise)**
+#### Face-to-face (on-premise)
 
 - Potential to create and sustain a positive and responsive relationship. 
 - Highly intensive, potentially emotional and slow paced. 
@@ -113,11 +115,11 @@ Field Ops primary means of interaction with food business operators is through d
 
 Premise-based tools (day book, statement of resources, condition records) are critical for sharing data between field operatives and businesses. 
 
-**Letters and email**
+#### Letters and email
 
 Formal communication, including official records of compliance outcomes and enforcement, are delivered by letter or email. An unstructured and dispersed archive of correspondence exists between an FBO and the different teams and individuals (within and outside of Field Ops) that it has contact with. 
 
-**FSA website**
+#### FSA website
 
 - The FSA website is the main repository for information and guidance for businesses and consumer.  GOV.UK signposts towards here. 
 
@@ -127,7 +129,7 @@ Formal communication, including official records of compliance outcomes and enfo
 
 Field Ops personnel wear many different hats that result in a complex and often guarded relationship between the FSA and food businesses. As the **face of the FSA** with a direct connection with businesses, they are critical in setting the tone of the relationship.
 
-**Competent Authority**
+#### Competent Authority
 
 - The FSA has a formal relationship with FBOs to monitor approved activities. It needs to be impartial, independent and trusted. 
 - The relationship is not optional. It is governed by many pieces of legislation. 
@@ -135,7 +137,7 @@ Field Ops personnel wear many different hats that result in a complex and often 
 - The relationship of Competent Authority is necessary but not often welcome for FBOs. 
 - FBOs may be charged for Competent Authority activities.
 
-**Advisor**
+#### Advisor
 
 - FBOs want to leverage the expertise of FSA vets and inspectors to help them shape their operations to deliver food that builds consumer confidence. 
 
@@ -147,14 +149,13 @@ Field Ops personnel wear many different hats that result in a complex and often 
 
 - The Advisor relationship  is overshadowed by Competent Authority and Enforcer relationship, which can undermine the potential for positive collaboration. 
 
-
-**Enforcer**
+#### Enforcer
 
 * Field Ops are the frontline enforcers or guardians of food standards. These are set externally by legislation and policymakers.
 
 ### Key Resources
 
-**Qualified workforce**
+#### Qualified workforce
 
 - Vets, inspectors and auditors who carry out inspection activities.
 - Includes a significant outsourced population, supplied by Service Delivery Partner. A lot of the skills and knowledge sit outside the FSA. 
@@ -162,7 +163,7 @@ Field Ops personnel wear many different hats that result in a complex and often 
 - Onboarding and training is not always effective to maintain consistent standards.
 - Operational structure and geographical boundaries are not well aligned across inspection domains.
 
-**Food Business Profiles and History**
+#### Food Business Profiles and History
 
 - This is necessary for segmentation and planning, including inspection preparation. 
 
@@ -172,18 +173,17 @@ Field Ops personnel wear many different hats that result in a complex and often 
 
 - Profiles are maintained separately by the Service Delivery Partner, partly because of the lack of information sharing with the FSA.
 
-
-**Food Chain Information**
+#### Food Chain Information
 
 * Critical for traceability and provenance (across all food domains). 
 * Data capture is not well standardised.
 * Relies on industry compliance and tooling. 
 
-**Animal Condition Information**
+#### Animal Condition Information
 
 * Critical for animal welfare monitoring, and used in conjunction with traceability intelligence. 
 
-**Official Guidance**
+#### Official Guidance
 
 - Key guidance include Meat Industry Guide, Manual for Official Controls and the related forms and supporting notes. No significant issues for finding the right information. 
 

@@ -75,19 +75,17 @@ Without commonly grounded inspection processes and well understood user needs, t
 
 #### Steps
 
-- [ ] Review organisational value proposition
-  - Go back to the business model 
-  - Agree the value proposition for the principal customer segment
-    - Why matters only in the context of who
+- [ ] Review business model and organisational [value proposition](business-model-canvas#value-proposition)
+  - Agree the value proposition for the [principal customer segment](business-model-canvas#food-business-operators)
 - [ ] Define key indicators that demonstrate value delivery
-  - Indicators that are materially significant to FBOs (who receive value)
+  - Consider indicators that are materially significant to FBOs (who receive value)
   - Liaise with FBOs about the indicators
 - [ ] Review operational and governance reporting for outcome focus
   - A lot of energy is spent producing the current operational reports 
-  - Do the existing reports help you focus on these outcomes?
+  - Consider whether the existing reports help Field Ops focus on these outcomes
 - [ ] Identify gaps in data collection or processing
   - Are you collecting the right data to report on outcome success
-  - Align outcome measurement to core processes
+  - Align outcome measurement requirements to core processes
 - [ ] Provision standard governance and operational reporting suite
   - Don’t just add more reports, but remove obsolete reports
   - This will keep clear operational focus on shared, priority outcomes
