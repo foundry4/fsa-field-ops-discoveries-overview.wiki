@@ -98,7 +98,7 @@ This pathway aligns with the following Ops Transformation [Seven Elements](align
 
 ---
 
-### [Pathway 3: Cost Efficiency](pathway-2-cost-efficiency)
+### [Pathway 3: Cost Efficiency](pathway-3-cost-efficiency)
 
 #### Goal
 

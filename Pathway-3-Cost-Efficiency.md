@@ -1,7 +1,5 @@
 ## Pathway Summary
 
-[![Pathway 3: Cost Efficiency](uploads/3-cost-efficiency.png)](pathway-3-cost-efficiency)
-
 ### Goal
 
 - Understanding bottom line impacts of operations
@@ -13,13 +11,13 @@
 
 #### Strategic Alignment
 
-This pathway aligns with the following Ops Transformation [Seven Elements](https://github.com/foundry4/fsa-field-ops-discoveries-overview/wiki/alignment-scorecard#vision) of the future delivery model.
+This pathway aligns with the following Ops Transformation [Seven Elements](alignment-scorecard#vision) of the future delivery model.
 
 - Shared accountability between industry and the FSA
 - Tailored inspection regime
 - Modernised management
 
-
+[![Pathway 3: Cost Efficiency](uploads/3-cost-efficiency.png)](pathway-3-cost-efficiency)
 
 ## Recommendations
 
@@ -27,9 +25,9 @@ This pathway aligns with the following Ops Transformation [Seven Elements](https
 
 Food business operators can request an [advisory visit](http://food.gov.uk/business-guidance/applying-for-approval-of-a-meat-establishment#advisory-visits) to support an application for approval as a meat plant establishment. Since 2019 the FSA has levied a charge of £362.88. Since March 2020 there have been only 5 visits made. 
 
-- There is an operational and resourcing overhead for maintaining the service offer, and for managing and delivering visits. 
+- There is an operational and resourcing overhead for maintaining the service offer (even if unused), and for managing, delivering and following up visits. 
 - The real total cost of visit provision is unlikely to be met by the current charging level. 
-- Business demand is low, and the need can be met by industry group bodies and professionals. 
+- Business demand is low, and the need can be met by industry group bodies and professionals (in line with the [Shared Accountability principle](alignment-scorecard#vision) for the future operating model)
 
 It is therefore recommended to stop offering the advisory service even as a chargeable service in order to focus resourcing on in-life inspection services. 
 
