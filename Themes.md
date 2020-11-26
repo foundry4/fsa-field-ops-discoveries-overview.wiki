@@ -1,6 +1,6 @@
 Field Ops carries out official controls activities as the Competent Authority for food safety across the meat, dairy and wine sectors in England & Wales. 
 
-The [discoveries](discovery-index) conducted find that inspection services are [fundamentally the same](macro-comparison), but operationally divergent. Some differences are to be expected because of variations across sectors (at an industry, policy and legislative level).  However, other factors, including the historical evolution of the Food Standards Agency - originating in meat hygiene standards, before absorbing raw milk and wine oversight duties - have resulted in further operational complications that undermine the opportunity for consistent and efficient service delivery. 
+The [discoveries](discovery-index) conducted find that inspection services are [fundamentally the same](commonalities), but operationally divergent. Some differences are to be expected because of variations across sectors (at an industry, policy and legislative level).  However, other factors, including the historical evolution of the Food Standards Agency - originating in meat hygiene standards, before absorbing raw milk and wine oversight duties - have resulted in further operational complications that undermine the opportunity for consistent and efficient service delivery. 
 
 ### Operational Mission
 
