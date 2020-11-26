@@ -40,7 +40,11 @@ The recommendations are grouped into three core pathways to support transition t
 
 They are designed to fit into existing organisational agendas rather than to raise a new set of competing priorities. 
 
-### Pathway 1: Continuous Improvement 
+[![Roadmap](uploads/roadmap.png)](roadmap)
+
+
+
+### [Pathway 1: Continuous Improvement](pathway-1-continuous-improvement) 
 
 #### Goals
 
@@ -50,11 +54,11 @@ They are designed to fit into existing organisational agendas rather than to rai
 
 #### Recommendations
 
-1. Map inspection processes and outcomes
-2. Define metrics for operational outcomes
-3. Embed domain alignment into change process
-4. Standardise operational planning model
-5. Roll out activity logging
+1. [Map inspection processes and outcomes](pathway-1-continuous-improvement#map-inspection-processes-and-outcomes)
+2. [Define metrics for operational outcomes](pathway-1-continuous-improvement#define-metrics-for-operational-outcomes)
+3. [Embed domain alignment into change process](pathway-1-continuous-improvement#embed-domain-alignment-into-change-process)
+4. [Standardise operational planning model](pathway-1-continuous-improvement#standardise-operational-planning-model)
+5. [Roll out activity logging](pathway-1-continuous-improvement#roll-out-activity-logging)
 
 #### Strategic  Alignment
 
@@ -65,9 +69,11 @@ This pathway aligns with the following Ops Transformation [Seven Elements](align
 - Transparent compliance
 - In-house capability and capacity
 
-[![Pathway 1: Continuous Improvement](uploads/1-continuous-improvement.png)](1-continuous-improvement)
 
-### Pathway 2: Shared Accountability
+
+----
+
+### [Pathway 2: Shared Accountability](pathway-2-shared-accountability)
 
 #### Goals
 
@@ -77,9 +83,9 @@ This pathway aligns with the following Ops Transformation [Seven Elements](align
 
 #### Recommendations
 
-1. Standardise FBO profiles
-2. Set up for online registration
-3. Extend FBO self administration online
+1. [Standardise FBO profiles](pathway-2-shared-accountability#standardise-fbo-profiles)
+2. [Set up for online registration](pathway-2-shared-accountability#set-up-for-online-registration)
+3. [Extend FBO self administration online](pathway-2-shared-accountability#extend-fbo-self-administration-online)
 #### Strategic  Alignment
 
 This pathway aligns with the following Ops Transformation [Seven Elements](alignment-scorecard#vision) of the future delivery model.
@@ -88,9 +94,11 @@ This pathway aligns with the following Ops Transformation [Seven Elements](align
 - Tailored inspection regime
 - Digitised real time data by default
 
-[![Pathway 2: Shared Accountability](uploads/2-shared-accountability.png)](2-shared-accountability)
 
-### Pathway 3: Cost Efficiency
+
+---
+
+### [Pathway 3: Cost Efficiency](pathway-2-cost-efficiency)
 
 #### Goal
 
@@ -98,8 +106,8 @@ This pathway aligns with the following Ops Transformation [Seven Elements](align
 
 #### Recommendations
 
-1. Stop meat plant advisory visits
-2. Assess full cost of charging
+1. [Stop meat plant advisory visits](pathway-2-cost-efficiency#stop-meat-plant-advisory-visits)
+2. [Assess full cost of charging](pathway-2-cost-efficiency#assess-full-cost-of-charging)
 
 #### Strategic  Alignment
 
@@ -109,7 +117,6 @@ This pathway aligns with the following Ops Transformation [Seven Elements](align
 - Tailored inspection regime
 - Modernised management
 
-[![Pathway 3: Cost Efficiency](uploads/3-cost-efficiency.png)](3-cost-efficiency)
 
 
 
