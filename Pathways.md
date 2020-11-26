@@ -106,8 +106,8 @@ This pathway aligns with the following Ops Transformation [Seven Elements](align
 
 #### Recommendations
 
-1. [Stop meat plant advisory visits](pathway-2-cost-efficiency#stop-meat-plant-advisory-visits)
-2. [Assess full cost of charging](pathway-2-cost-efficiency#assess-full-cost-of-charging)
+1. [Stop meat plant advisory visits](pathway-3-cost-efficiency#stop-meat-plant-advisory-visits)
+2. [Assess full cost of charging](pathway-3-cost-efficiency#assess-full-cost-of-charging)
 
 #### Strategic  Alignment
 
