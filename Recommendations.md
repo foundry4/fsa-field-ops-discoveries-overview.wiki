@@ -1,3 +1,16 @@
+The suite of recommendations arising from this discovery are focused on Field Ops Continuous Improvement opportunities. 
+
+Jump to: 
+
+- Context:  [Programme Scope](#programme-scope) | [Recommendation Criteria](pathways#programme-criteria) 
+- Recommendations:
+  - [Pathways](pathways#pathways) (including visual roadmap)
+  - [Pathway 1: Continuous Improvement](pathway-1-continuous-improvement)
+  - [Pathway 2: Shared Accountability](pathway-2-shared-accountability)
+  - [Pathway 3: Cost Efficiency](pathway-3-cost-efficiency)
+
+
+
 ## Programme Scope
 
 We are using the following assumptions and definitions to pitch recommendations for the Continuous Improvement programme to take forward, and to ensure correct roadmap positioning and prioritisation. 
