@@ -1,4 +1,4 @@
-## Pathway 1: Continuous Improvement 
+## Pathway Summary
 
 #### Goals
 

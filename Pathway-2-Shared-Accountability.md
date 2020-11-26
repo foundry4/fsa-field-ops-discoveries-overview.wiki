@@ -1,4 +1,4 @@
-## Pathway 2: Shared Accountability
+## Pathway Summary
 
 #### Goals
 
