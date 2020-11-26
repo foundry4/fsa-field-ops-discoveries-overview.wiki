@@ -33,7 +33,7 @@ This origin certainly influences the language used in the canvas, particularly w
 
 ## Mission
 
-This canvas is centred on the role that Field Operations plays in delivering the FSA’s goal. It is framed around the following mission question, that is based on the FSA vision and mission. 
+This canvas is centred on the role that Field Operations plays in delivering the FSA’s goal. It is framed around the following mission question, that is based on the FSA [vision]((alignment-scorecard#vision)) and [mission](alignment-scorecard#mission). 
 
 >  How does the FSA assure food we can trust through Field Operations?
 
@@ -87,15 +87,15 @@ The value proposition underpins and bounds why the inspection service exists and
 
 The proposition sits within the mission of delivering “food we can trust” and can be captured in three key statements :
 
-#### Enable consumer confidence in food businesses
+> Enable consumer confidence in food businesses
 
 Food businesses are looking for a badge of honour that stands them apart in the market.  Consumers want independent assurance that their suppliers adhere to expected standards.  The FSA are the competent authority that provides that assurance. 
 
-#### Enable supply chain transparency and accountability through traceability monitoring
+> Enable supply chain transparency and accountability through traceability monitoring
 
 For FBOs, this supports their inputs as well as their outcomes. 
 
-#### Safeguard animal welfare in the food production cycle
+> Safeguard animal welfare in the food production cycle
 
 This is of direct interest to consumers, but also of producers and supply chain providers to Food Business Operators and their market (including retailers). Field Ops observe animal safety practice and observe, record and communicate condition information that is used across the supply chain for pricing as well as herd health management.  
 
