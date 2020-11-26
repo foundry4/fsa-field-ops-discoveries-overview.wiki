@@ -1,9 +1,7 @@
 The following delivery principles are recommended to underpin a consistent approach to align Continuous Improvement and Ops Transformation. These have evolved in response to findings from the [discoveries](discovery-index) carried out over 2019-2020.  
 
-
-
 - Own the service
-  - Define, apply and own standards
+  - Define, apply and own food standards
   - Build service management capability
   - Communicate value proposition
 - Be user-driven
@@ -28,15 +26,9 @@ Define, apply and own standards
 
 
 
-Build service management capability
-
-Communicate value proposition
-
-- Reputation is poor
 
 
-
-Delivery Strategy Principles
+See also Delivery Strategy Principles
 
 Different approach needed depending on sphere of control
 
